@@ -1,0 +1,75 @@
+body {
+  color: black;
+  padding: 0;
+  margin: 0;
+}
+
+.red {
+  background-color: red;
+}
+
+@media (min-width: 800px) and (max-width: 1400px) {
+  header {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    background-color: lightgreen;
+    margin-bottom: 1rem;
+  }
+  header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header .navbar .name {
+    margin-left: 1.5rem;
+    font-size: 27px;
+  }
+  header .navbar .items {
+    display: flex;
+    margin-right: 1.5rem;
+  }
+  header .navbar .items .item a {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+  }
+}
+
+@media (min-width: 800px) and (max-width: 1400px) {
+  main .cards {
+    display: flex;
+    flex-wrap: wrap;
+  }
+  main .cards .outer-card {
+    margin-right: 0.25rem;
+    margin-bottom: 0.25rem;
+  }
+  main .cards .outer-card .card {
+    margin-left: 3px;
+    border: 2px dashed black;
+    display: flex;
+  }
+  main .cards .outer-card .card .card-img {
+    margin: 0.25rem;
+  }
+  main .cards .outer-card .card .card-img img {
+    width: 261px;
+    height: 198px;
+  }
+  main .cards .outer-card .card .card-text {
+    margin-top: 2rem;
+    margin-left: 1rem;
+    margin-right: 0.5rem;
+    width: 11rem;
+  }
+  main .cards .outer-card .card .card-text .small-details {
+    display: flex;
+    margin-bottom: 0.75rem;
+  }
+  main .cards .outer-card .card .card-text .small-details .date,
+  main .cards .outer-card .card .card-text .small-details .vs,
+  main .cards .outer-card .card .card-text .small-details .outcome {
+    margin-right: 0.75rem;
+  }
+}/*# sourceMappingURL=style.css.map */

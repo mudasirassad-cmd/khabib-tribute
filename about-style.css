@@ -1,0 +1,37 @@
+body {
+  color: black;
+  padding: 0;
+  margin: 0;
+}
+
+.red {
+  background-color: red;
+}
+
+@media (min-width: 800px) and (max-width: 1400px) {
+  header {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    background-color: lightgreen;
+    margin-bottom: 1rem;
+  }
+  header .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  header .navbar .name {
+    margin-left: 1.5rem;
+    font-size: 27px;
+  }
+  header .navbar .items {
+    display: flex;
+    margin-right: 1.5rem;
+  }
+  header .navbar .items .item a {
+    margin-right: 1rem;
+    text-decoration: none;
+    color: black;
+    font-size: 17px;
+  }
+}/*# sourceMappingURL=about-style.css.map */
